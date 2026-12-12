@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIXORA — MAKE. EXPLORE. CREATE.</title>
+  <meta name="description" content="PIXORA is a creative workshop platform for making, experimenting, and sharing design work in small studio rooms.">
+  <meta name="theme-color" content="#0B0B0D">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js', 'reveal-ready');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="PIXORA home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">PIXORA<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-box" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="workshops.html">Workshops</a></li>
+          <li><a href="workshops.html#schedule">Schedule</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="wishlist.html">Wishlist <span class="nav-count" data-nav-wishlist-count>0</span></a></li>
+                  </ul>
+        <a class="btn btn--primary nav-cta" href="registration.html">Get tickets</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>PIXORA · Season 01 / 2027 · MAKE. EXPLORE. CREATE.</p>
+          <h1 id="hero-title">MAKE.<br>EXPLORE.<br><em>create.</em></h1>
+          <p class="hero-lede">A dark editorial home for graphic-design workshops — posters, mentors and small rooms where rough ideas become finished work.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="workshops.html">Explore workshops <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost" href="registration.html">Reserve your seat</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>Hands-on labs</dt>
+              <dd>08</dd>
+            </div>
+            <div>
+              <dt>Largest class</dt>
+              <dd>20</dd>
+            </div>
+            <div>
+              <dt>Average rating</dt>
+              <dd>4.8</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" data-reveal aria-hidden="true">
+          <span class="hero-word">Make</span>
+          <span class="hero-shape hero-shape--sage"></span>
+          <span class="hero-shape hero-shape--yellow"></span>
+          <article class="poster">
+            <span class="poster-kicker">PIXORA / Season 01</span>
+            <p class="poster-title">Make<br>explore<br><em>create.</em></p>
+          </article>
+          <span class="sticker">Small rooms · Big making</span>
+          <div class="hero-mini-card">
+            <span>Next session</span>
+            <strong id="hero-next-title">Beyond the Frame</strong>
+            <span id="hero-next-date">16 January 2027</span>
+            <span class="hero-countdown" id="hero-countdown">Starts in —</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-group"><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span></span>
+        <span class="marquee-group"><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span><span>Create · Learn · Make · Repeat ·&nbsp;</span></span>
+      </div>
+    </div>
+
+    <section class="section" aria-labelledby="about-title">
+      <div class="container intro-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>01 / The studio</p>
+          <h2 id="about-title">Not Just Another <em>Workshop.</em></h2>
+        </div>
+
+        <div class="intro-body" data-reveal>
+          <p class="lede">PIXORA is a place to experiment out loud: try a technique, argue with a rough draft, steal a better idea from the table next to you, and keep going until the work starts to look like yours.</p>
+          <p class="section-note">No endless theory. No crowded webinar chat. Just a clear brief, tools ready on the table, and feedback while the work is still changeable.</p>
+
+          <div class="pillar-grid">
+            <article class="pillar" data-reveal>
+              <span class="pillar-index">01</span>
+              <h3>Experiment first</h3>
+              <p>Start with raw material and permission to make the first version awkward.</p>
+            </article>
+            <article class="pillar" data-reveal>
+              <span class="pillar-index">02</span>
+              <h3>Small rooms, real feedback</h3>
+              <p>Up to 20 people per class, so mentors can actually look at your work.</p>
+            </article>
+            <article class="pillar" data-reveal>
+              <span class="pillar-index">03</span>
+              <h3>Leave with work</h3>
+              <p>Every lab ends with a finished piece, a short showcase, and notes for what to try next.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight directions-section" aria-labelledby="directions-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>02 / Creative directions</p>
+            <h2 id="directions-title">Find your <em>creative direction.</em></h2>
+          </div>
+          <p class="section-meta">Start with one curiosity. The room will do the rest.</p>
+        </div>
+
+        <div class="direction-list" data-reveal>
+          <a class="direction-row direction-row--navy" href="workshops.html?q=type+playground">
+            <span class="direction-index">01</span>
+            <span class="direction-main">
+              <span class="direction-title">Typography</span>
+              <span class="direction-copy">Letters as shapes, voices, and volume.</span>
+            </span>
+            <span class="direction-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="direction-row" href="workshops.html?category=branding">
+            <span class="direction-index">02</span>
+            <span class="direction-main">
+              <span class="direction-title">Branding</span>
+              <span class="direction-copy">Marks and systems with a point of view.</span>
+            </span>
+            <span class="direction-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="direction-row" href="workshops.html?category=illustration">
+            <span class="direction-index">03</span>
+            <span class="direction-main">
+              <span class="direction-title">Illustration</span>
+              <span class="direction-copy">Bold shapes, clean edges, lively characters.</span>
+            </span>
+            <span class="direction-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="direction-row" href="workshops.html?category=digital">
+            <span class="direction-index">04</span>
+            <span class="direction-main">
+              <span class="direction-title">Digital Design</span>
+              <span class="direction-copy">Images and campaigns made for screens.</span>
+            </span>
+            <span class="direction-arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="direction-row" href="workshops.html?q=photo">
+            <span class="direction-index">05</span>
+            <span class="direction-main">
+              <span class="direction-title">Visual Art</span>
+              <span class="direction-copy">Recombine photographs until they say more.</span>
+            </span>
+            <span class="direction-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight finder-section" aria-labelledby="finder-title">
+      <div class="container finder-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>03 / Creative Finder</p>
+          <h2 id="finder-title">Not sure where to <em>start?</em></h2>
+          <p class="section-note">Answer three quick questions. We will match you with the PIXORA lab that fits your interest, level, and goal — no account, no AI service, just the season data on this page.</p>
+        </div>
+
+        <form class="finder-form" id="creative-finder" data-reveal novalidate>
+          <fieldset class="finder-group">
+            <legend>What pulls you in?</legend>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="typography"> Typography & letters</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="branding"> Brands & logos</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="illustration"> Illustration & characters</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="editorial"> Layouts & magazines</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="motion"> Color & motion</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="photo"> Photo manipulation</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="social"> Social campaigns</label>
+            <label class="finder-option"><input type="radio" name="finder-interest" value="portfolio"> Portfolio & presentation</label>
+          </fieldset>
+
+          <fieldset class="finder-group">
+            <legend>Where are you now?</legend>
+            <label class="finder-option"><input type="radio" name="finder-level" value="beginner"> Just starting</label>
+            <label class="finder-option"><input type="radio" name="finder-level" value="intermediate"> Growing / intermediate</label>
+            <label class="finder-option"><input type="radio" name="finder-level" value="any"> Either works</label>
+          </fieldset>
+
+          <fieldset class="finder-group">
+            <legend>What do you want to leave with?</legend>
+            <label class="finder-option"><input type="radio" name="finder-goal" value="finished"> A finished piece</label>
+            <label class="finder-option"><input type="radio" name="finder-goal" value="portfolio"> Portfolio material</label>
+            <label class="finder-option"><input type="radio" name="finder-goal" value="tool"> A tool I can reuse</label>
+            <label class="finder-option"><input type="radio" name="finder-goal" value="style"> A clearer visual style</label>
+          </fieldset>
+
+          <p class="field-error finder-error" id="finder-error" role="alert" hidden></p>
+
+          <div class="finder-actions">
+            <button class="btn btn--primary" type="submit">Find my workshop</button>
+            <button class="btn btn--ghost" type="reset">Start over</button>
+          </div>
+
+          <div class="finder-result" id="finder-result" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>04 / Featured workshops</p>
+            <h2 id="featured-title">Posters from the <em>season.</em></h2>
+          </div>
+          <a class="text-link" href="workshops.html">View all workshops <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="work-grid" id="featured-workshops" data-reveal></div>
+
+        <noscript>
+          <p class="section-note">Featured workshops need JavaScript to load. You can browse the full season on the Workshops page.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section showcase-section" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>05 / Creative showcase</p>
+            <h2 id="showcase-title">Made in <em>the Workshop.</em></h2>
+          </div>
+          <p class="section-meta">Illustrative outcomes from each lab — not real participant submissions.</p>
+        </div>
+
+        <div class="showcase-grid" id="showcase-grid" data-reveal></div>
+        <noscript><p class="section-note">Showcase examples need JavaScript to load from the workshop data.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section--navy" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head section-head--light" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>06 / Learn by making</p>
+            <h2 id="why-title">Learn by making, <em>not by watching.</em></h2>
+          </div>
+          <p class="section-note">Every lab follows the same honest rhythm: brief, attempt, feedback, finish.</p>
+        </div>
+
+        <div class="advantage-grid">
+          <article class="advantage" data-reveal>
+            <span class="advantage-index">01</span>
+            <h3>Start with a real brief</h3>
+            <p>No blank-page lectures. You get material, constraints, and a deadline that makes decisions.</p>
+          </article>
+          <article class="advantage" data-reveal>
+            <span class="advantage-index">02</span>
+            <h3>Make rough versions fast</h3>
+            <p>Sketches, crops, palettes, and loops are supposed to look unfinished at first.</p>
+          </article>
+          <article class="advantage" data-reveal>
+            <span class="advantage-index">03</span>
+            <h3>Get feedback while it matters</h3>
+            <p>Mentors point at the exact crop, word, color, or transition that needs another pass.</p>
+          </article>
+          <article class="advantage" data-reveal>
+            <span class="advantage-index">04</span>
+            <h3>Finish and show the work</h3>
+            <p>Leave with a piece you can print, post, or put in your portfolio — certificate included.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>07 / Your creative journey</p>
+            <h2 id="journey-title">From first sketch to <em>shared work.</em></h2>
+          </div>
+          <a class="text-link" href="workshops.html">Start with a workshop <span aria-hidden="true">→</span></a>
+        </div>
+
+        <ol class="journey-list" data-reveal>
+          <li class="journey-step">
+            <span class="journey-number">01</span>
+            <h3>Pick a direction</h3>
+            <p>Follow a poster, a category, or the thing you keep saving images of.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-number">02</span>
+            <h3>Save your seat</h3>
+            <p>Choose a pass and the number of seats. Your demo booking stays in this browser.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-number">03</span>
+            <h3>Make in the studio</h3>
+            <p>Work through rough drafts with a mentor nearby and tools already on the table.</p>
+          </li>
+          <li class="journey-step">
+            <span class="journey-number">04</span>
+            <h3>Share what you made</h3>
+            <p>Show the piece, collect notes, and turn the strongest work into portfolio material.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="stories-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>08 / Notes from the studio</p>
+            <h2 id="stories-title">What makers <em>take home.</em></h2>
+          </div>
+          <p class="section-meta">Illustrative demo stories from a fictional community, not verified reviews.</p>
+        </div>
+
+        <div class="quote-grid" data-reveal>
+          <figure class="quote-card">
+            <blockquote>
+              <p>I arrived with folders of saved references and no finished piece. Leaving with a poster I actually made changed how I start now.</p>
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">RP</span>
+              <div>
+                <strong>Rani P.</strong>
+                <span>Beyond the Frame · demo story</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote>
+              <p>The feedback was specific: tighten the crop, lose the third colour. That kind of note is hard to get from a video.</p>
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">DS</span>
+              <div>
+                <strong>Dimas S.</strong>
+                <span>Brand From Scratch · demo story</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="quote-card">
+            <blockquote>
+              <p>Six hours was enough to go from grey boxes to a spread I actually wanted to print.</p>
+            </blockquote>
+            <figcaption>
+              <span class="avatar" aria-hidden="true">MK</span>
+              <div>
+                <strong>Maya K.</strong>
+                <span>Layout Lab · demo story</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight journal-section" aria-labelledby="journal-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>09 / Creative Journal</p>
+            <h2 id="journal-title">Notes on making <em>things well.</em></h2>
+          </div>
+          <p class="section-meta">Short studio reads on type, layouts, portfolios, and color.</p>
+        </div>
+
+        <div class="journal-grid" id="journal-grid" data-reveal></div>
+        <noscript><p class="section-note">Journal articles need JavaScript to load.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>10 / Good questions</p>
+          <h2 id="faq-title">Before you book <em>a room.</em></h2>
+          <p class="section-note">Everything you need to know before you pick a room. Still curious? <a href="mailto:hello@pixora.studio">Write to us</a> — a real human reads every message.</p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <div class="faq-item is-open">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-answer-1" id="faq-question-1">
+                Do I need design experience?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+              <p>Start with a Beginner lab if the tools are new to you. Intermediate sessions assume you can already make a rough version and want sharper decisions, faster feedback, and a more finished piece.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                What should I bring?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2" hidden>
+              <p>Bring a laptop or tablet if you have one, plus anything you sketch with. If you do not have the right device, mention it in your booking notes and we will prepare a studio machine.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+                Are the tools provided?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3" hidden>
+              <p>Each workshop page lists its tools. Software, templates, source images, and printed materials are prepared for the room; the Studio Pass also includes a printed take-home kit.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+                Will I get a certificate?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4" hidden>
+              <p>Yes. Finish the brief, join the final showcase, and you will receive a PIXORA certificate of completion after the session.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+                How does payment work?
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5" hidden>
+              <p>PIXORA is a student demo project. No payment is processed. Confirming a booking only saves the details in your browser so you can review the experience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-band__inner" data-reveal>
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Season 01 / 2027</p>
+        <h2 id="cta-title">Pick a room. Make something <em>honest.</em></h2>
+        <p>Browse the season posters, choose the brief that nags at you, and give your next idea somewhere to go.</p>
+        <div class="hero-actions">
+          <a class="btn btn--dark" href="workshops.html">Browse the season <span aria-hidden="true">→</span></a>
+          <a class="btn btn--outline-dark" href="registration.html">Reserve a seat</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal modal--confirm journal-dialog" id="journal-dialog" aria-labelledby="journal-article-title">
+    <div class="confirm-panel journal-panel">
+      <button class="modal__close" type="button" id="journal-close" aria-label="Close article">
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span id="journal-article-category"></span></p>
+      <h2 id="journal-article-title"></h2>
+      <p class="journal-dek" id="journal-article-dek"></p>
+      <div class="journal-body" id="journal-article-body"></div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="PIXORA home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span class="brand-name">PIXORA<span class="brand-dot">.</span></span>
+        </a>
+        <p>A creative workshop and design learning platform for people who would rather make than scroll.</p>
+        <p class="footer-note">Student project for Web Programming 1. No real payments or personal data are processed. All names and stories are fictional.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workshops.html">Workshops</a></li>
+          <li><a href="workshops.html#schedule">Schedule</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+                    <li><a href="registration.html">Register</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@pixora.studio">hello@pixora.studio</a></li>
+          <li><address>PIXORA Studio<br>Yogyakarta, Indonesia</address></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>MAKE. EXPLORE. CREATE.</span>
+      <span>© <span data-year>2026</span> PIXORA. Demo project.</span>
+    </div>
+  </footer>
+
+  <script src="js/vendor/jquery-3.7.1.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+<script src="js/cursor.js" defer></script>
+</body>
+</html>

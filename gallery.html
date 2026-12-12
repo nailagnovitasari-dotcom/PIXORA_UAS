@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — PIXORA</title>
+<meta name="description" content="Sample workshop artwork from PIXORA gallery categories.">
+<meta name="theme-color" content="#0B0B0D">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js','reveal-ready');</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="PIXORA home"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">PIXORA<span class="brand-dot">.</span></span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span class="nav-toggle-box" aria-hidden="true"><span></span><span></span></span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Primary">
+<ul class="nav-list">
+<li><a href="index.html">Home</a></li>
+<li><a href="workshops.html">Workshops</a></li>
+<li><a href="workshops.html#schedule">Schedule</a></li>
+<li><a href="gallery.html" aria-current="page">Gallery</a></li>
+<li><a href="instructors.html">Instructors</a></li>
+<li><a href="tickets.html">My Tickets</a></li>
+<li><a href="wishlist.html">Wishlist <span class="nav-count" data-nav-wishlist-count>0</span></a></li>
+</ul>
+<a class="btn btn--primary nav-cta" href="registration.html">Get tickets</a>
+</nav>
+</div>
+</header>
+<main id="main"><section class="page-hero"><div class="container"><nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Gallery</li></ol></nav><p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>PIXORA Gallery / Sample work</p><h1>Work worth<br><em>zooming in on.</em></h1><p class="page-lede" style="margin-top:18px">Illustrative sample outcomes created as CSS posters for each PIXORA lab. Filter by category, open a piece for details, then jump to the workshop behind it.</p></div></section>
+<section class="section"><div class="container">
+<div class="filter-row" style="margin-bottom:24px"><span class="filter-label">Category</span><div class="filter-chips" id="gallery-filters" role="group" aria-label="Filter gallery by category"></div></div>
+<div class="page-grid" id="gallery-grid" aria-live="polite"></div>
+<noscript><p class="section-note">The gallery needs JavaScript to load sample work.</p></noscript>
+</div></section></main>
+<dialog class="modal modal--confirm" id="gallery-dialog" aria-labelledby="gallery-detail-title"><div class="confirm-panel">
+<button class="modal__close" type="button" id="gallery-close" aria-label="Close artwork details"><span aria-hidden="true">×</span></button>
+<div class="work-cover" id="gallery-detail-cover" aria-hidden="true"><span class="cover-title" id="gallery-detail-cover-title"></span><span class="cover-shape"></span></div>
+<p class="eyebrow" style="margin-top:22px"><span class="eyebrow-dot" aria-hidden="true"></span><span id="gallery-detail-category"></span></p>
+<h2 id="gallery-detail-title"></h2><p id="gallery-detail-desc" style="color:var(--muted);margin:12px 0"></p>
+<p class="sample-label">Sample work</p>
+<div class="confirm-actions" style="margin-top:20px"><a class="btn btn--primary" id="gallery-detail-link" href="workshops.html">View the workshop →</a></div>
+</div></dialog>
+<footer class="site-footer">
+<div class="container footer-grid">
+<div class="footer-brand"><a class="brand" href="index.html" aria-label="PIXORA home"><span class="brand-mark" aria-hidden="true">P</span><span class="brand-name">PIXORA<span class="brand-dot">.</span></span></a><p>A creative workshop and design learning platform for people who would rather make than scroll.</p><p class="footer-note">Student project for Web Programming 1. No real payments or personal data are processed. All names and stories are fictional.</p></div>
+<div class="footer-col"><h3>Explore</h3><ul>
+<li><a href="index.html">Home</a></li><li><a href="workshops.html">Workshops</a></li><li><a href="workshops.html#schedule">Schedule</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="instructors.html">Instructors</a></li><li><a href="tickets.html">My Tickets</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="registration.html">Register</a></li>
+</ul></div>
+<div class="footer-col"><h3>Contact</h3><ul><li><a href="mailto:hello@pixora.studio">hello@pixora.studio</a></li><li><address>PIXORA Studio<br>Yogyakarta, Indonesia</address></li></ul></div>
+</div>
+<div class="container footer-bottom"><span>MAKE. EXPLORE. CREATE.</span><span>© <span data-year>2026</span> PIXORA. Demo project.</span></div>
+</footer>
+<script src="js/vendor/jquery-3.7.1.min.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/gallery.js" defer></script>
+<script src="js/cursor.js" defer></script>
+</body>
+</html>

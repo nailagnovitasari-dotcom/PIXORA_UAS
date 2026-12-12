@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Brand identity poster with logo marks, colour swatches and a packaging box mockup">
+  <rect width="800" height="600" fill="#141618"/>
+  <g stroke="#26292c" stroke-width="1"><path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/></g>
+  <!-- primary logo mark -->
+  <g>
+    <circle cx="520" cy="196" r="88" fill="none" stroke="#d7ff35" stroke-width="20"/>
+    <text x="520" y="232" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="96" font-weight="900" fill="#f4f3ee">N</text>
+    <text x="520" y="322" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#92929b" letter-spacing="6">NORTHWIND STUDIO</text>
+  </g>
+  <!-- logo variants row -->
+  <g>
+    <rect x="330" y="352" width="84" height="84" fill="#d7ff35"/>
+    <text x="372" y="408" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="52" font-weight="900" fill="#0b0b0d">N</text>
+    <circle cx="452" cy="394" r="42" fill="#f4f3ee"/>
+    <circle cx="452" cy="394" r="17" fill="#141618"/>
+    <path d="M516 352h84v84h-84z M516 352l84 84M600 352l-84 84" stroke="#f4f3ee" stroke-width="13" fill="none"/>
+    <text x="330" y="472" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#92929b" letter-spacing="3">MARK · GEOMETRY · GRID</text>
+  </g>
+  <!-- packaging mockup, right -->
+  <g transform="rotate(4 680 400)">
+    <path d="M618 330l86-26 78 26v128l-78 24-86-24z" fill="#f4f3ee"/>
+    <path d="M618 330l86 24 78-24-78-26z" fill="#d7ff35"/>
+    <path d="M704 354v128" stroke="#c9c9cd" stroke-width="3"/>
+    <circle cx="661" cy="400" r="20" fill="none" stroke="#0b0b0d" stroke-width="8"/>
+    <rect x="726" y="392" width="38" height="7" fill="#0b0b0d"/><rect x="726" y="406" width="26" height="7" fill="#92929b"/>
+  </g>
+  <!-- colour swatches -->
+  <g>
+    <rect x="40" y="88" width="52" height="52" fill="#d7ff35"/><rect x="100" y="88" width="52" height="52" fill="#f4f3ee"/>
+    <rect x="160" y="88" width="52" height="52" fill="#3a3f42"/><rect x="220" y="88" width="52" height="52" fill="none" stroke="#d7ff35" stroke-width="4"/>
+    <text x="40" y="170" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#92929b" letter-spacing="3">PALETTE 01</text>
+  </g>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">LOGO · PACKAGING · GUIDELINES</text>
+</svg>

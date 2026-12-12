@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Motion graphics poster with animation frames, a play button and a colour timeline">
+  <rect width="800" height="600" fill="#17130a"/>
+  <g stroke="#2c2513" stroke-width="1"><path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/></g>
+  <!-- ghost trail of a moving disc -->
+  <circle cx="300" cy="196" r="46" fill="#d7ff35" opacity=".16"/>
+  <circle cx="360" cy="196" r="46" fill="#d7ff35" opacity=".38"/>
+  <circle cx="420" cy="196" r="46" fill="#d7ff35" opacity=".65"/>
+  <circle cx="480" cy="196" r="46" fill="#d7ff35"/>
+  <path d="M468 172l40 24-40 24z" fill="#0b0b0d"/>
+  <!-- frame strip -->
+  <g>
+    <rect x="150" y="292" width="500" height="118" fill="#0b0b0d" stroke="#d7ff35" stroke-width="4"/>
+    <g fill="#f4f3ee">
+      <rect x="170" y="292" width="14" height="20"/><rect x="214" y="292" width="14" height="20"/><rect x="258" y="292" width="14" height="20"/><rect x="302" y="292" width="14" height="20"/>
+      <rect x="346" y="292" width="14" height="20"/><rect x="390" y="292" width="14" height="20"/><rect x="434" y="292" width="14" height="20"/><rect x="478" y="292" width="14" height="20"/>
+      <rect x="522" y="292" width="14" height="20"/><rect x="566" y="292" width="14" height="20"/><rect x="610" y="292" width="14" height="20"/>
+      <rect x="170" y="390" width="14" height="20"/><rect x="214" y="390" width="14" height="20"/><rect x="258" y="390" width="14" height="20"/><rect x="302" y="390" width="14" height="20"/>
+      <rect x="346" y="390" width="14" height="20"/><rect x="390" y="390" width="14" height="20"/><rect x="434" y="390" width="14" height="20"/><rect x="478" y="390" width="14" height="20"/>
+      <rect x="522" y="390" width="14" height="20"/><rect x="566" y="390" width="14" height="20"/><rect x="610" y="390" width="14" height="20"/>
+    </g>
+    <!-- frames: disc grows -->
+    <circle cx="240" cy="352" r="11" fill="#d7ff35"/><circle cx="340" cy="352" r="19" fill="#d7ff35"/>
+    <circle cx="440" cy="352" r="27" fill="#f4f3ee"/><circle cx="540" cy="352" r="35" fill="#d7ff35"/>
+  </g>
+  <!-- timeline bars -->
+  <g>
+    <rect x="150" y="448" width="500" height="14" fill="#2c2513"/>
+    <rect x="150" y="448" width="120" height="14" fill="#f4f3ee"/><rect x="270" y="448" width="180" height="14" fill="#d7ff35"/>
+    <path d="M450 442v26" stroke="#f4f3ee" stroke-width="4"/>
+    <text x="150" y="492" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#92929b" letter-spacing="3">00:00 ——— 00:06 LOOP</text>
+  </g>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">FRAMES · TIMING · LOOP</text>
+</svg>

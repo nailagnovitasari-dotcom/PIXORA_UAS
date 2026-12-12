@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Experimental typography poster with oversized Aa letterforms and type specimen strokes">
+  <rect width="800" height="600" fill="#141410"/>
+  <circle cx="552" cy="238" r="150" fill="none" stroke="#d7ff35" stroke-width="5"/>
+  <circle cx="552" cy="238" r="118" fill="none" stroke="#3a3d2c" stroke-width="2" stroke-dasharray="7 9"/>
+  <text x="452" y="330" font-family="Arial,Helvetica,sans-serif" font-size="270" font-weight="900" fill="#f4f3ee">Aa</text>
+  <text x="452" y="330" font-family="Arial,Helvetica,sans-serif" font-size="270" font-weight="900" fill="none" stroke="#d7ff35" stroke-width="2.5" stroke-dasharray="12 10" opacity=".65">Aa</text>
+  <!-- baseline guides -->
+  <g stroke="#d7ff35" stroke-width="2" opacity=".8">
+    <path d="M120 132h620M120 330h620M120 374h620"/>
+  </g>
+  <text x="120" y="122" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#d7ff35" letter-spacing="3">CAP HEIGHT</text>
+  <text x="120" y="368" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#d7ff35" letter-spacing="3">BASELINE</text>
+  <!-- specimen rows -->
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="900">
+    <text x="96" y="470" font-size="56" fill="#f4f3ee">Rr</text>
+    <text x="190" y="470" font-size="56" fill="#d7ff35">Gg</text>
+    <text x="292" y="470" font-size="56" fill="#f4f3ee" font-style="italic">Qq</text>
+    <text x="388" y="470" font-size="56" fill="none" stroke="#f4f3ee" stroke-width="2">Ss</text>
+    <text x="484" y="470" font-size="56" fill="#92929b">%&amp;</text>
+  </g>
+  <g fill="#92929b" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" letter-spacing="9">
+    <text x="96" y="516">ABCDEFGHIJKLM</text>
+    <text x="96" y="544">NOPQRSTUVWXYZ</text>
+  </g>
+  <text x="560" y="544" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="700" fill="#d7ff35" letter-spacing="3">SCALE · VOICE · VOLUME</text>
+</svg>

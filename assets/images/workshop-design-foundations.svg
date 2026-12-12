@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Surreal photo collage poster with an arched window, layered mountains and floating picture frames">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232a1e"/><stop offset=".55" stop-color="#5a6b3a"/><stop offset="1" stop-color="#c8d86a"/>
+    </linearGradient>
+    <clipPath id="arch"><path d="M330 96 h250 a18 18 0 0 1 18 18 v330 h-286 V114 a18 18 0 0 1 18-18z"/></clipPath>
+  </defs>
+  <rect width="800" height="600" fill="#12140f"/>
+  <g stroke="#2c331f" stroke-width="1">
+    <path d="M0 120h800M0 240h800M0 360h800M0 480h800M160 0v600M320 0v600M480 0v600M640 0v600" opacity=".5"/>
+  </g>
+  <!-- floating small photo, rotated -->
+  <g transform="rotate(-7 250 220)">
+    <rect x="150" y="120" width="200" height="150" fill="#f4f3ee"/>
+    <rect x="162" y="132" width="176" height="110" fill="#31402a"/>
+    <circle cx="300" cy="168" r="17" fill="#d7ff35"/>
+    <path d="M162 242l58-52 44 34 34-26 40 44z" fill="#87986a"/>
+    <rect x="162" y="252" width="90" height="8" fill="#9a9a92"/>
+  </g>
+  <!-- main arched photo -->
+  <g clip-path="url(#arch)">
+    <rect x="312" y="96" width="286" height="348" fill="url(#sky)"/>
+    <circle cx="500" cy="210" r="54" fill="#d7ff35"/>
+    <circle cx="500" cy="210" r="54" fill="none" stroke="#0b0b0d" stroke-width="3" stroke-dasharray="10 8"/>
+    <path d="M312 380l88-96 64 58 52-44 82 82v64H312z" fill="#1c2416"/>
+    <path d="M312 420l120-84 76 52 90-40v96H312z" fill="#0e1209"/>
+    <circle cx="392" cy="150" r="5" fill="#f4f3ee"/><circle cx="540" cy="132" r="4" fill="#f4f3ee"/><circle cx="564" cy="258" r="5" fill="#d7ff35"/>
+  </g>
+  <path d="M330 96h250a18 18 0 0 1 18 18v330H312V114a18 18 0 0 1 18-18z" fill="none" stroke="#d7ff35" stroke-width="5"/>
+  <!-- second floating frame, bottom right, overlapping -->
+  <g transform="rotate(5 640 420)">
+    <rect x="548" y="344" width="182" height="136" fill="#19191d" stroke="#f4f3ee" stroke-width="4"/>
+    <path d="M560 452l52-58 36 30 30-22 40 50z" fill="#d7ff35"/>
+    <rect x="560" y="356" width="70" height="9" fill="#f4f3ee"/>
+  </g>
+  <!-- crop marks + scissors-ish tick -->
+  <g stroke="#d7ff35" stroke-width="4">
+    <path d="M96 80v34M79 97h34M704 500v34M687 517h34"/>
+  </g>
+  <circle cx="452" cy="330" r="9" fill="none" stroke="#0b0b0d" stroke-width="3"/>
+  <rect x="0" y="470" width="800" height="130" fill="#0b0b0d" opacity=".45"/>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">CROP · LAYER · RECOMPOSE</text>
+</svg>

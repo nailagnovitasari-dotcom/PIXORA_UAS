@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vector illustration poster with a geometric character made of circles and triangles">
+  <rect width="800" height="600" fill="#171318"/>
+  <circle cx="150" cy="120" r="52" fill="none" stroke="#3a343d" stroke-width="16"/>
+  <path d="M648 84l44 76h-88z" fill="#d7ff35"/>
+  <circle cx="708" cy="176" r="12" fill="#f4f3ee"/>
+  <path d="M84 330l30 52H54z" fill="#f4f3ee"/>
+  <path d="M700 360l18 30 34-4-24 24 6 34-34-16-32 18 4-35-26-22 34-2z" fill="#d7ff35"/>
+  <rect x="110" y="470" width="70" height="14" rx="7" fill="#92929b"/>
+  <rect x="640" y="250" width="90" height="16" rx="8" fill="#f4f3ee" transform="rotate(24 685 258)"/>
+  <!-- character -->
+  <g>
+    <ellipse cx="470" cy="508" rx="150" ry="22" fill="#0b0b0d" opacity=".55"/>
+    <path d="M392 486c-10-26-6-44 10-58l14 22c-8 8-10 18-4 30z" fill="#f4f3ee"/>
+    <rect x="380" y="252" width="180" height="226" rx="78" fill="#f4f3ee"/>
+    <path d="M470 160l58 84H412z" fill="#d7ff35"/>
+    <circle cx="470" cy="148" r="15" fill="#d7ff35"/>
+    <circle cx="414" cy="344" r="24" fill="#0b0b0d"/>
+    <circle cx="526" cy="344" r="24" fill="#0b0b0d"/>
+    <circle cx="422" cy="336" r="8" fill="#f4f3ee"/><circle cx="534" cy="336" r="8" fill="#f4f3ee"/>
+    <path d="M446 404c16 16 32 16 48 0" fill="none" stroke="#0b0b0d" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="398" cy="390" r="13" fill="#d7ff35"/><circle cx="542" cy="390" r="13" fill="#d7ff35"/>
+    <path d="M560 330c44-8 66 10 74 38" fill="none" stroke="#f4f3ee" stroke-width="20" stroke-linecap="round"/>
+    <path d="M380 356c-40 14-52 40-46 68" fill="none" stroke="#f4f3ee" stroke-width="20" stroke-linecap="round"/>
+    <path d="M430 478h80" stroke="#0b0b0d" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <!-- shape sheet -->
+  <g fill="none" stroke="#92929b" stroke-width="3">
+    <circle cx="180" cy="240" r="26"/><rect x="226" y="214" width="52" height="52"/>
+    <path d="M310 214l30 52h-60z"/>
+  </g>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">SHAPES · ANCHORS · PATHS</text>
+</svg>

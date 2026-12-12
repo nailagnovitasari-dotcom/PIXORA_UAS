@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Editorial magazine spread poster with headline, columns of text and a grid">
+  <rect width="800" height="600" fill="#101418"/>
+  <g stroke="#232a30" stroke-width="1"><path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/></g>
+  <g transform="rotate(-2 400 280)">
+    <!-- spread -->
+    <rect x="196" y="92" width="428" height="360" fill="#1a2026"/>
+    <rect x="208" y="104" width="404" height="336" fill="#eeece4"/>
+    <rect x="410" y="104" width="4" height="336" fill="#c9c6bb"/>
+    <!-- left page -->
+    <text x="232" y="150" font-family="Georgia,serif" font-size="25" font-style="italic" fill="#0b0b0d">Sunday</text>
+    <rect x="232" y="162" width="150" height="14" fill="#0b0b0d"/><rect x="232" y="182" width="110" height="14" fill="#0b0b0d"/>
+    <rect x="232" y="214" width="64" height="8" fill="#9dbb1e"/>
+    <g fill="#8f8c81">
+      <rect x="232" y="238" width="158" height="7"/><rect x="232" y="254" width="158" height="7"/><rect x="232" y="270" width="140" height="7"/>
+      <rect x="232" y="292" width="158" height="7"/><rect x="232" y="308" width="152" height="7"/><rect x="232" y="324" width="120" height="7"/>
+      <rect x="232" y="352" width="158" height="7"/><rect x="232" y="368" width="146" height="7"/><rect x="232" y="384" width="158" height="7"/>
+    </g>
+    <text x="232" y="428" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#0b0b0d" letter-spacing="3">FEATURE — P.04</text>
+    <!-- right page image block -->
+    <rect x="432" y="126" width="156" height="118" fill="#14181d"/>
+    <circle cx="510" cy="178" r="30" fill="#d7ff35"/>
+    <path d="M432 244l48-44 34 28 26-18 48 34z" fill="#3c454e"/>
+    <rect x="432" y="262" width="120" height="12" fill="#0b0b0d"/><rect x="432" y="280" width="84" height="12" fill="#0b0b0d"/>
+    <g fill="#8f8c81">
+      <rect x="432" y="312" width="156" height="7"/><rect x="432" y="328" width="156" height="7"/><rect x="432" y="344" width="132" height="7"/>
+      <rect x="432" y="368" width="156" height="7"/><rect x="432" y="384" width="148" height="7"/><rect x="432" y="400" width="110" height="7"/>
+    </g>
+    <text x="566" y="428" text-anchor="end" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" fill="#0b0b0d">05</text>
+  </g>
+  <!-- grid annotations -->
+  <g stroke="#d7ff35" stroke-width="3" fill="none">
+    <path d="M196 70v452M624 70v452M176 104h468"/>
+  </g>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">GRID · HIERARCHY · RHYTHM</text>
+</svg>

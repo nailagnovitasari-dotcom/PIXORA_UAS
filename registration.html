@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register &amp; My Tickets — PIXORA</title>
+  <meta name="description" content="Reserve a seat at a PIXORA graphic design workshop. Choose a session, pick a ticket, review your booking summary, and keep your booking history in one place.">
+  <meta name="theme-color" content="#0B0B0D">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="PIXORA home">
+        <span class="brand-mark" aria-hidden="true">P</span>
+        <span class="brand-name">PIXORA<span class="brand-dot">.</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-box" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workshops.html">Workshops</a></li>
+          <li><a href="workshops.html#schedule">Schedule</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="wishlist.html">Wishlist <span class="nav-count" data-nav-wishlist-count>0</span></a></li>
+                  </ul>
+        <a class="btn btn--primary nav-cta" href="registration.html">Get tickets</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Registration</li>
+          </ol>
+        </nav>
+
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>PIXORA Season 01 / 2027</p>
+        <h1 id="page-title">BOOK YOUR<br><em>seat.</em></h1>
+        <p class="page-lede">Choose a lab, pick your pass, and tell us who is coming. This is a demo booking flow — no real payment is processed.</p>
+        <div class="hero-actions">
+          <a class="btn btn--ghost" href="workshops.html">Browse workshops</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="booking-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="booking-title">Registration and booking</h2>
+
+        <ol class="steps" aria-label="Registration steps">
+          <li class="step step--active"><span class="step-index">01</span>Your details</li>
+          <li class="step"><span class="step-index">02</span>Workshop &amp; ticket</li>
+          <li class="step"><span class="step-index">03</span>Review &amp; confirm</li>
+        </ol>
+
+        <div class="booking-layout">
+          <div class="booking-main">
+            <form class="booking-form" id="registration-form" novalidate>
+              <section class="panel" aria-labelledby="details-title">
+                <div class="panel__head">
+                  <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Step 01</p>
+                  <h2 id="details-title">Participant details</h2>
+                  <p>Tell us who is coming. We use these details for your booking record and certificate.</p>
+                </div>
+
+                <fieldset class="form-grid">
+                  <legend class="visually-hidden">Participant details</legend>
+
+                  <div class="field">
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="fullName" autocomplete="name" placeholder="Rani Putri" aria-describedby="full-name-hint full-name-error" required>
+                    <p class="field-hint" id="full-name-hint">As it should appear on your certificate.</p>
+                    <p class="field-error" id="full-name-error" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" placeholder="rani@example.com" aria-describedby="email-error" required>
+                    <p class="field-error" id="email-error" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="phone">WhatsApp number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="numeric" placeholder="081234567890" aria-describedby="phone-error" required>
+                    <p class="field-error" id="phone-error" hidden></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="city">City</label>
+                    <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="Yogyakarta" aria-describedby="city-error" required>
+                    <p class="field-error" id="city-error" hidden></p>
+                  </div>
+
+                  <div class="field field--full">
+                    <label for="experience">Experience level</label>
+                    <select id="experience" name="experience" aria-describedby="experience-error" required>
+                      <option value="">Choose your level</option>
+                      <option value="beginner">Beginner — this is my first step</option>
+                      <option value="some">Some experience — I have tried a few projects</option>
+                      <option value="working">Working designer — I want to sharpen a skill</option>
+                    </select>
+                    <p class="field-error" id="experience-error" hidden></p>
+                  </div>
+
+                  <div class="field field--full">
+                    <label for="notes">Notes <span class="field-optional">(optional)</span></label>
+                    <textarea id="notes" name="notes" rows="3" maxlength="200" aria-describedby="notes-hint notes-error" placeholder="Anything we should know? Accessibility needs, dietary notes, or a laptop request."></textarea>
+                    <p class="field-hint" id="notes-hint">Up to 200 characters.</p>
+                    <p class="field-error" id="notes-error" hidden></p>
+                  </div>
+                </fieldset>
+              </section>
+
+              <section class="panel" aria-labelledby="ticket-title">
+                <div class="panel__head">
+                  <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Step 02</p>
+                  <h2 id="ticket-title">Choose your lab &amp; pass</h2>
+                  <p>Pick the room first. Then choose how much of the studio you want to take with you.</p>
+                </div>
+
+                <div class="field field--full">
+                  <label for="workshop-select">Workshop</label>
+                  <select id="workshop-select" name="workshop" aria-describedby="workshop-error" required></select>
+                  <p class="field-error" id="workshop-error" hidden></p>
+                </div>
+
+                <fieldset class="ticket-fieldset" id="ticket-fieldset" aria-describedby="ticket-error">
+                  <legend class="field-legend">Ticket type</legend>
+
+                  <div class="ticket-grid" id="ticket-grid"></div>
+                  <p class="field-error" id="ticket-error" hidden></p>
+                </fieldset>
+
+                <div class="qty-row" id="qty-row">
+                  <div>
+                    <p class="qty-label" id="qty-label">Number of seats</p>
+                    <p class="qty-hint" id="qty-hint">Maximum 5 seats per booking · 12 seats available</p>
+                    <p class="field-error" id="seat-error" hidden></p>
+                  </div>
+                  <div class="qty-control" role="group" aria-labelledby="qty-label">
+                    <button class="qty-btn" type="button" id="qty-minus" aria-label="Remove one seat">−</button>
+                    <span class="qty-value" id="seat-count" aria-live="polite">2</span>
+                    <button class="qty-btn" type="button" id="qty-plus" aria-label="Add one seat">+</button>
+                  </div>
+                </div>
+              </section>
+
+              <section class="panel" aria-labelledby="confirm-title">
+                <div class="panel__head">
+                  <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Step 03</p>
+                  <h2 id="confirm-title">Review &amp; confirm</h2>
+                  <p>One last look. Your booking is saved on this device only, and no payment is taken.</p>
+                </div>
+
+                <div class="form-errors" id="form-errors" role="alert" hidden>
+                  <strong>Please check the highlighted fields.</strong>
+                  <ul></ul>
+                </div>
+
+                <label class="check-row" id="terms-row">
+                  <input type="checkbox" id="terms" name="terms" aria-describedby="terms-error" required>
+                  <span>I understand this is a demo booking and no real payment will be processed.</span>
+                </label>
+                <p class="field-error" id="terms-error" hidden></p>
+
+                <div class="form-actions">
+                  <button class="btn btn--primary" type="submit" id="confirm-booking">Confirm booking <span aria-hidden="true">→</span></button>
+                  <button class="btn btn--ghost" type="reset" id="reset-booking">Reset form</button>
+                </div>
+                <p class="form-footnote">Your details stay in this browser. You can cancel the booking from your history at any time.</p>
+              </section>
+            </form>
+          </div>
+
+          <aside class="booking-summary" aria-labelledby="summary-title" aria-live="polite">
+            <p class="summary-demo">Demo booking · no payment</p>
+
+            <div class="summary-head">
+              <span class="summary-mini cover--photo" id="summary-mini" aria-hidden="true">01</span>
+              <div>
+                <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Your selection</p>
+                <h2 id="summary-title">Beyond the Frame</h2>
+              </div>
+            </div>
+
+            <p class="summary-meta" id="summary-meta">Sat, 16 January 2027 · 09:00–15:00 WIB</p>
+            <p class="summary-mentor" id="summary-mentor">With Alya Prameswari</p>
+
+            <div class="summary-rows">
+              <div class="summary-row"><span>Ticket</span><strong id="summary-ticket">Creative Pro</strong></div>
+              <div class="summary-row"><span>Seats</span><strong id="summary-seats">2</strong></div>
+              <div class="summary-row"><span>Unit price</span><strong id="summary-unit">Rp 325.000</strong></div>
+              <div class="summary-row"><span>Subtotal</span><strong id="summary-subtotal">Rp 650.000</strong></div>
+              <div class="summary-row"><span>Platform fee</span><strong>Free</strong></div>
+            </div>
+
+            <div class="summary-total">
+              <span>Total</span>
+              <strong id="summary-total">Rp 650.000</strong>
+            </div>
+
+            <p class="summary-note" id="summary-note">10 seats will remain after this booking. Your seat is held only after confirmation.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="history" aria-labelledby="history-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>After you book</p>
+            <h2 id="history-title" tabindex="-1">My <em>tickets.</em></h2>
+          </div>
+          <p class="section-meta">Stored on this device only</p>
+        </div>
+
+        <div class="history-toolbar">
+          <div class="history-tabs" id="history-tabs" role="group" aria-label="Filter bookings by status">
+            <button class="history-tab is-active" type="button" data-history-filter="all" aria-pressed="true">All <span id="history-count-all">0</span></button>
+            <button class="history-tab" type="button" data-history-filter="confirmed" aria-pressed="false">Confirmed <span id="history-count-confirmed">0</span></button>
+            <button class="history-tab" type="button" data-history-filter="cancelled" aria-pressed="false">Cancelled <span id="history-count-cancelled">0</span></button>
+          </div>
+
+          <div class="history-actions">
+            <button class="btn btn--ghost btn--sm" type="button" id="clear-all-bookings" hidden>Clear all</button>
+            <div class="clear-confirmation" id="clear-confirmation" hidden>
+              <span>Remove all bookings?</span>
+              <button class="btn btn--ghost btn--sm" type="button" id="cancel-clear-all">Keep bookings</button>
+              <button class="btn btn--text-danger btn--sm" type="button" id="confirm-clear-all">Yes, clear all</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="field-error" id="history-storage-error" role="alert" hidden></p>
+
+        <div class="history-list" id="history-list" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="modal modal--confirm" id="booking-confirmation" aria-labelledby="booking-confirmation-title">
+    <div class="confirm-panel">
+      <button class="modal__close" type="button" id="booking-confirmation-close" aria-label="Cancel and keep editing">
+        <span aria-hidden="true">×</span>
+      </button>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Review booking</p>
+      <h2 id="booking-confirmation-title">Save this booking?</h2>
+      <p>Please check the details below. This is a demo booking: it is saved only in this browser and no real payment is processed.</p>
+
+      <div class="booking-confirm-summary">
+        <div class="summary-row"><span>Participant</span><strong id="confirm-participant-name"></strong></div>
+        <div class="summary-row"><span>Contact</span><strong id="confirm-participant-contact"></strong></div>
+        <div class="summary-row"><span>Experience</span><strong id="confirm-participant-experience"></strong></div>
+        <div class="summary-row" id="confirm-notes-row" hidden><span>Notes</span><strong id="confirm-participant-notes"></strong></div>
+        <div class="summary-row"><span>Workshop</span><strong id="confirm-workshop-title"></strong></div>
+        <div class="summary-row"><span>Schedule</span><strong id="confirm-workshop-meta"></strong></div>
+        <div class="summary-row"><span>Ticket</span><strong id="confirm-ticket-meta"></strong></div>
+        <div class="summary-row"><span>Total</span><strong id="confirm-total"></strong></div>
+      </div>
+
+      <div class="form-errors" id="booking-save-error" role="alert" hidden></div>
+
+      <div class="confirm-actions">
+        <button class="btn btn--ghost" type="button" id="cancel-save-booking">Keep editing</button>
+        <button class="btn btn--primary" type="button" id="save-booking">Yes, save booking</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal modal--success" id="booking-success" aria-labelledby="success-title">
+    <div class="success-panel">
+      <button class="modal__close" type="button" aria-label="Close confirmation">
+        <span aria-hidden="true">×</span>
+      </button>
+      <span class="success-mark" aria-hidden="true">✓</span>
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Booking confirmed</p>
+      <h2 id="success-title">You’re on the list.</h2>
+      <p class="success-lede">Your seat is saved on this device. Bring your booking code and a curious brain.</p>
+
+      <div class="success-code">
+        <span>Booking code</span>
+        <strong id="success-code">PX-M8K2QF</strong>
+      </div>
+
+      <div class="success-summary">
+        <p><strong id="success-workshop-title">Design Foundations</strong><br><span id="success-workshop-meta">Sat, 16 January 2027 · 09:00–15:00 WIB</span></p>
+        <p><span id="success-ticket-meta">Creative Pro · 2 seats</span><br><strong id="success-total">Rp 650.000</strong></p>
+      </div>
+
+      <div class="success-actions">
+        <button class="btn btn--primary" type="button" id="view-bookings">View my bookings</button>
+        <button class="btn btn--ghost" type="button" id="print-booking">Print ticket</button>
+        <button class="btn btn--ghost" type="button" id="book-another">Book another</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal modal--confirm" id="cancel-booking" aria-labelledby="cancel-title">
+    <div class="confirm-panel">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Cancel booking</p>
+      <h2 id="cancel-title">Let this seat go?</h2>
+      <p>Your booking will be marked as cancelled and the seat will return to the workshop. You can book again later.</p>
+      <p class="cancel-booking-meta"><strong id="cancel-booking-title"></strong> · <span id="cancel-booking-code"></span><br><span id="cancel-booking-meta"></span></p>
+      <div class="form-errors" id="cancel-booking-error" role="alert" hidden></div>
+      <div class="confirm-actions">
+        <button class="btn btn--ghost" type="button" id="keep-booking">Keep my booking</button>
+        <button class="btn btn--primary" type="button" id="confirm-cancel">Yes, cancel</button>
+      </div>
+    </div>
+  </dialog>
+
+  <section class="print-summary" id="print-summary" aria-hidden="true"></section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="PIXORA home">
+          <span class="brand-mark" aria-hidden="true">P</span>
+          <span class="brand-name">PIXORA<span class="brand-dot">.</span></span>
+        </a>
+        <p>A creative workshop and design learning platform for people who would rather make than scroll.</p>
+        <p class="footer-note">Student project for Web Programming 1. No real payments or personal data are processed. All names and stories are fictional.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="workshops.html">Workshops</a></li>
+          <li><a href="workshops.html#schedule">Schedule</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="instructors.html">Instructors</a></li>
+          <li><a href="tickets.html">My Tickets</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+                    <li><a href="registration.html">Register</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="mailto:hello@pixora.studio">hello@pixora.studio</a></li>
+          <li><address>PIXORA Studio<br>Yogyakarta, Indonesia</address></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>MAKE. EXPLORE. CREATE.</span>
+      <span>© <span data-year>2026</span> PIXORA. Demo project.</span>
+    </div>
+  </footer>
+
+  <script src="js/vendor/jquery-3.7.1.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/registration.js" defer></script>
+<script src="js/cursor.js" defer></script>
+</body>
+</html>

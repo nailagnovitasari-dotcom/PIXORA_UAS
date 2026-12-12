@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Portfolio presentation board poster with project tiles, a browser window and results chart">
+  <rect width="800" height="600" fill="#15121a"/>
+  <g stroke="#292232" stroke-width="1"><path d="M0 150h800M0 300h800M0 450h800M200 0v600M400 0v600M600 0v600"/></g>
+  <!-- main board -->
+  <g transform="rotate(-1.5 400 260)">
+    <rect x="150" y="84" width="500" height="340" fill="#1e1a26" stroke="#3a3348" stroke-width="3"/>
+    <rect x="150" y="84" width="500" height="38" fill="#14101c"/>
+    <circle cx="176" cy="103" r="8" fill="#d7ff35"/><circle cx="202" cy="103" r="8" fill="#f4f3ee"/><circle cx="228" cy="103" r="8" fill="#5a5268"/>
+    <rect x="500" y="94" width="126" height="18" rx="9" fill="#2c2638"/>
+    <!-- project tiles -->
+    <rect x="172" y="142" width="146" height="118" fill="#d7ff35"/>
+    <circle cx="245" cy="186" r="24" fill="#0b0b0d"/>
+    <rect x="188" y="226" width="84" height="10" fill="#0b0b0d"/><rect x="188" y="242" width="58" height="8" fill="#0b0b0d" opacity=".6"/>
+    <rect x="330" y="142" width="146" height="118" fill="#f4f3ee"/>
+    <path d="M330 234l40-46 30 26 28-18 48 38z" fill="#14101c"/>
+    <rect x="346" y="160" width="72" height="10" fill="#14101c"/>
+    <rect x="488" y="142" width="140" height="118" fill="#2c2638"/>
+    <text x="506" y="190" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" fill="#f4f3ee">CASE</text>
+    <text x="506" y="216" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="900" fill="#d7ff35">STUDY</text>
+    <rect x="506" y="230" width="70" height="8" fill="#92929b"/>
+    <!-- chart tile -->
+    <rect x="172" y="278" width="226" height="122" fill="#14101c"/>
+    <g fill="#d7ff35"><rect x="196" y="348" width="26" height="34"/><rect x="238" y="330" width="26" height="52"/><rect x="280" y="340" width="26" height="42" fill="#f4f3ee"/><rect x="322" y="312" width="26" height="70"/></g>
+    <path d="M196 344l52-22 42 8 58-30" fill="none" stroke="#f4f3ee" stroke-width="4"/>
+    <!-- sticky note -->
+    <rect x="488" y="278" width="140" height="122" fill="#d7ff35" transform="rotate(3 558 339)"/>
+    <text x="506" y="316" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="900" fill="#0b0b0d">SHIP IT</text>
+    <rect x="506" y="330" width="96" height="8" fill="#0b0b0d" opacity=".65"/><rect x="506" y="346" width="74" height="8" fill="#0b0b0d" opacity=".65"/>
+    <path d="M506 384l18-12v22z" fill="#0b0b0d"/>
+  </g>
+  <text x="36" y="556" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#d7ff35" letter-spacing="4">BOARDS · CASES · SEQUENCE</text>
+</svg>
